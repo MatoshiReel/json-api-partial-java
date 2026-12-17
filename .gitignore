@@ -42,3 +42,4 @@ build/
 localization
 README.md
 src/main/java/ru/reel/request
+src/main/java/com/reel/errors
