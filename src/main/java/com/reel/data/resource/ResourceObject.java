@@ -1,4 +1,4 @@
-package com.reel.data;
+package com.reel.data.resource;
 
 public class ResourceObject {
     public String type;

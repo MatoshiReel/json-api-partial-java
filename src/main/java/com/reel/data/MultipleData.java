@@ -1,5 +1,7 @@
 package com.reel.data;
 
+import com.reel.data.resource.ResourceObject;
+
 import java.util.ArrayList;
 import java.util.Objects;
 
